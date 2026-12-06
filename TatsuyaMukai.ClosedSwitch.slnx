@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TatsuyaMukai.ClosedSwitch/TatsuyaMukai.ClosedSwitch.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TatsuyaMukai.ClosedSwitch.Tests/TatsuyaMukai.ClosedSwitch.Tests.csproj" />
+  </Folder>
+</Solution>
